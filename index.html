@@ -63,12 +63,15 @@ footer{max-width:900px;margin:0 auto;padding:16px 0 22px;border-top:1px solid #1
 @media(max-width:800px){.hero{padding-top:40px}.feature-grid{grid-template-columns:1fr}.browser{max-width:100%}.editor-layout{grid-template-columns:1fr}}
 @media(max-width:600px){.wrap{width:calc(100% - 36px)}.topbar{min-height:65px}.nav{gap:10px}.nav .ghost{display:block}.hero{padding:40px 0 28px}.section{padding-bottom:35px}.feature-grid{grid-template-columns:1fr}footer{padding:16px 0 22px}}
 
+body { background: black; color: white; }
+button, button.primary, button.ghost, .nav a:not(.brand) { background: black; color: white; border: 1px solid white; border-radius: 0; padding: 10px; transition: none; }
+button:hover, button.primary:hover, button.ghost:hover, .nav a:hover { background: gray; color: white; opacity: 1; }
 </style>
 </head>
 <body>
 <header class="topbar wrap">
 <a class="brand" href="/" aria-label="TCSites home"><span class="brand-mark">S</span><span>TCSites</span></a>
-<nav class="nav"><a class="ghost" href="#features">Features</a><a href="/#editer" style="display:inline-block;border:1px solid #eee;border-radius:4px;padding:9px 13px;background:#eee;color:#111;font-weight:600;font-size:12px">Open editor ↗</a></nav>
+<nav class="nav"><a class="ghost" href="#features">Features</a><a href="/#editer" class="editor-link">Open editor ↗</a></nav>
 </header>
 <main id="homeView">
 <section class="hero wrap">
